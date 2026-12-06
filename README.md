@@ -11,7 +11,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN/)
 [![Website](https://img.shields.io/badge/Portfolio-wiab.rf.gd-2EA043?style=flat&logo=googlechrome&logoColor=white)](https://wiab.rf.gd)
 
-[![Discord Presence](https://lanyard.cnrad.dev/api/YOUR_DISCORD_ID?theme=dark&bg=1a1b1e&borderRadius=10px)](https://discord.com/users/199374888442527746)
+[![Discord Presence](https://lanyard.cnrad.dev/api/199374888442527746?theme=dark&bg=1a1b1e&borderRadius=10px)](https://discord.com/users/199374888442527746)
 
 ## 💻 Tech Stack:
 
