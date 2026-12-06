@@ -15,7 +15,7 @@
 
 ## 💻 Tech Stack:
 
-![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54)
+![Python](https://img.shields.io/badge/python%20%C2%B7%20since%202022-3670A0?style=flat&logo=python&logoColor=ffdd54)
 ![SQL](https://img.shields.io/badge/SQL%20%C2%B7%20since%202021-336791?style=flat)
 ![MySQL](https://img.shields.io/badge/mysql%20%C2%B7%20since%202021-4479A1?style=flat&logo=mysql&logoColor=white)
 ![PHP](https://img.shields.io/badge/php%20%C2%B7%20since%202021-777BB4?style=flat&logo=php&logoColor=white)
