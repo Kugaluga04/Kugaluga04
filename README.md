@@ -37,3 +37,21 @@
 | [VaccuFind](https://github.com/Kugaluga04/vaccufind) | Vaccination booking and records site (UWI team project, 2021 | PHP, MySQL |
 | [The CUBE](https://github.com/Kugaluga04/thecube) | Browser platformer from CCW 2021: I built the website and trailer | JavaScript, PHP, CSS |
 | [SPDSS](https://github.com/Kugaluga04/spdss) | Solar Power Decision Support System for Barbados (UWI team project, 2021) | Laravel, PHP, MySQL |
+
+## 📚 What I'm Learning:
+
+I'm reviving my older solo and team projects: fixing them, putting them online and learning what I missed the firs time. Each box get ticked when I've done it myself.
+
+<details>
+<summary><b>☀️ SPDSS</b> · Laravel · <i>in progress</i></summary>
+
+- [ ] Run an old Laravel 8 project on a newer PHP (PHP versions, Composer version rules, lock files)
+- [ ] Understand Composer's security advisory blocking and why outdates frameworks get flagged
+- [ ] Fix broken access control: protect admin action with middleware and Laravel Gates
+- [ ] Write migrations that roll back safely, and keep seeded passwords out of public code
+- [ ] Debug routes, views and controllers that only fail on Linus hosting (case-sensitive file names)
+- [ ] Upgrade a framework step by step (Laravel 8 → 9 → 10) using the official upgrade guides
+- [ ] Deploy Laravel to shared hosting without a command line (InifinityFree)
+- [ ] Move a team rep to my own GitHub full history and no secrets
+
+</details>
