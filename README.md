@@ -25,7 +25,7 @@
 ![CSS](https://img.shields.io/badge/css%20%C2%B7%20since%202021-1572B6?style=flat&logo=css&logoColor=white)
 ![Java](https://img.shields.io/badge/java-ED8B00?style=flat&logo=openjdk&logoColor=white)
 ![C++](https://img.shields.io/badge/c%2B%2B%20%C2%B7%20since%202019-00599C?style=flat&logo=cplusplus&logoColor=white)
-![C#](https://img.shields.io/badge/c%23%20%C2%B7%20since%202020-512BD4?style=flat&logo=dotnet&logoColor=white)
+![C#](https://img.shields.io/badge/c%23%20%C2%B7%20since%202016-512BD4?style=flat&logo=dotnet&logoColor=white)
 ![Excel](https://img.shields.io/badge/Excel%20%C2%B7%20since%202022-217346?style=flat)
 ![Git](https://img.shields.io/badge/git%20%C2%B7%20since%202021-F05032?style=flat&logo=git&logoColor=white)
 ![Github](https://img.shields.io/badge/github%20%C2%B7%20since%202021-181717?style=flat&logo=github&logoColor=white)
