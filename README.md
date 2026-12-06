@@ -52,6 +52,6 @@ I'm reviving my older solo and team projects: fixing them, putting them online a
 - [ ] Debug routes, views and controllers that only fail on Linus hosting (case-sensitive file names)
 - [ ] Upgrade a framework step by step (Laravel 8 → 9 → 10) using the official upgrade guides
 - [ ] Deploy Laravel to shared hosting without a command line (InifinityFree)
-- [ ] Move a team rep to my own GitHub full history and no secrets
+- [x] Move a team rep to my own GitHub full history and no secrets
 
 </details>
