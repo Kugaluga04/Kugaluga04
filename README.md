@@ -5,7 +5,7 @@
 📊 Was a Junior Data Analyst on the BI team at 59A Ltd (UK, remote): Python tools to clean, validate and map retail datasets<br>
 🌐 Currently studying for CompTIA Network+<br>
 🔧 Fixed PCs, laptops, phones and controllers<br>
-°Hobbies: PC gaming (Pokémon, Kingdom Hearts, Final Fantasy, Persona), Anime, Cosplay, Hiking, Fishing, Reading
+°Hobbies: PC Gaming (Pokémon, Kingdom Hearts, Final Fantasy, Persona), Anime, Cosplay, Hiking, Fishing, Reading
 
 ## 🌐 Socials:
 
