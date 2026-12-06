@@ -1,8 +1,8 @@
 # ⟦ About Me ⟧:
 
-💻 Computer Science graduate · BSc Computer Science (Double), UWI Cave Hill 🇧🇧<br>
+💻 Computer Science Graduate · BSc Computer Science (Double), UWI Cave Hill 🇧🇧<br>
 💜 Proficient in 9 coding languages<br>
-📊 Was a Junior Data Analyst on the BI team at 59A Ltd (UK, remote): Python tools to clean, validate and map retail datasets<br>
+📊 Was a Junior Data Analyst on the BI team at 59A Ltd (UK, remote) 2022 - 2026: Python tools to clean, validate and map retail datasets<br>
 🌐 Currently studying for CompTIA Network+<br>
 🔧 Fixed PCs, laptops, phones and controllers<br>
 °Hobbies: PC Gaming (Pokémon, Kingdom Hearts, Final Fantasy, Persona), Anime, Cosplay, Hiking, Fishing, Reading
