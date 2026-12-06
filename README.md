@@ -55,3 +55,29 @@ I'm reviving my older solo and team projects: fixing them, putting them online a
 - [x] Move a team rep to my own GitHub full history and no secrets
 
 </details>
+
+
+
+<details>
+<summary><b>💉 VaccuFind</b> · PHP & MySQL · <i>done ✅</i></summary>
+
+- [x] Use prepared statements to protect against SQL injection
+- [x] Secure admin login with sessions and a hidden admin entrance
+- [x] Design popups, pagination and search for large record lists
+- [x] Connect PHP to a hosted MySQL database (InfinityFree) and fix foreign key and import errors
+- [x] Keep database logins out of Git and write a clear README
+- [x] Turn the project's data into dashboards with Power BI and Tableau
+
+</details>
+
+<details>
+<summary><b>🟦 The CUBE</b> · JavaScript & Phaser · <i>done ✅</i></summary>
+
+- [x] Replace an outdated video plugin with YouTube's official embed
+- [x] Lay out a page with flexbox so the footer sits below a game canvas
+- [x] Centre and resize a Phaser game canvas for different screens
+- [x] Work within web host file size limits (large audio files)
+- [x] Merge files from one GitHub repository into another without losing my changes
+
+</details>
+
